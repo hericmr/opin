@@ -1,23 +1,10 @@
-# OPIN - Observatório dos Professores Indígenas
-Plataforma de mapeamento e documentação de escolas indígenas no estado de São Paulo. Projeto [LINDI/UNIFESP](https://www.unifesp.br/) (2025).
+# Observatório dos Professores Indígenas do Estado de São Paulo (OPIN)
 
----
+Plataforma pública de mapeamento e documentação de escolas indígenas de São Paulo. Projeto da Licenciatura Intercultural Indígena (LINDI/UNIFESP), no âmbito da Ação Saberes Indígenas na Escola.
 
-## Índice
+[Site](https://opin.unifesp.br/) · [Nota técnica (DOI)](https://doi.org/10.5281/zenodo.25247345) · [MEC RED](https://mecred.mec.gov.br/recurso/371878)
 
-- [Sobre](#sobre)
-- [Funcionalidades](#funcionalidades)
-- [Tecnologias](#tecnologias)
-- [Início Rápido](#in%C3%ADcio-r%C3%A1pido)
-- [Estrutura do Projeto](#estrutura-do-projeto)
-- [Documentação](#documenta%C3%A7%C3%A3o)
-- [Licença](#licen%C3%A7a)
-
----
-
-## Sobre
-
-O OPIN é um observatório digital que reúne dados, mapas e informações sobre **escolas indígenas** em São Paulo. A plataforma busca tornar visíveis as realidades, histórias e práticas pedagógicas dessas comunidades por meio de uma interface colaborativa e acessível.
+O OPIN reúne mapas, histórias, materiais pedagógicos e produções audiovisuais. O conteúdo é de autoria dos professores indígenas vinculados à LINDI/UNIFESP. A plataforma foi desenvolvida por Héric Moura.
 
 ## Funcionalidades
 
@@ -47,11 +34,11 @@ O OPIN é um observatório digital que reúne dados, mapas e informações sobre
 
 ### Executando localmente
 
+Consulte o [guia de instalação](docs/Guia%20para%20Instala%C3%A7%C3%A3o.md). O arquivo `.env.example` não está disponível neste repositório; a configuração precisa ser fornecida antes da execução. Não publique credenciais.
+
 ```bash
 # Criar arquivo de ambiente
-cp .env.example .env
-
-# Iniciar containers em modo de desenvolvimento
+# Iniciar containers após configurar o ambiente conforme o guia de instalação
 make up
 ```
 
@@ -63,8 +50,8 @@ make up
 ### Comandos úteis
 
 ```bash
-make down          # Parar containers
-make reset-db      # Resetar banco de dados local
+make down          # Parar e remover containers; confirme os efeitos em volumes
+make reset-db      # Remove o banco local; faça backup antes
 make prod-up       # Iniciar em produção
 ```
 
@@ -86,5 +73,4 @@ src/
 
 ## Licença
 
-Este projeto está licenciado sob a licença indicada no arquivo `LICENSE`.
-
+O código-fonte está sob licença MIT, conforme [LICENSE](LICENSE). Essa licença não se estende automaticamente aos dados, textos, imagens, vídeos e materiais produzidos pelas comunidades e pelos professores indígenas. A nota técnica publicada no Zenodo e na MEC RED tem licença CC BY 4.0.
